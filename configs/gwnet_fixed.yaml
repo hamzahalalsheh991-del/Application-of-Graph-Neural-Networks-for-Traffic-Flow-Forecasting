@@ -1,0 +1,15 @@
+# Графовая модель: только дорожный граф
+model:
+  name: gwnet
+  graph: fixed
+data:
+  root: data
+  name: metr-la      # metr-la | pems-bay
+  threshold: 0.1     # порог веса ребра
+  fill: ffill        # заполнение пропусков на входе: ffill | mean
+train:
+  epochs: 100
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  patience: 15       # остановка, если MAE на валидации не снижается
